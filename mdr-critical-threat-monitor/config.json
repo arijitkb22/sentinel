@@ -1,0 +1,16 @@
+{
+  "agent_id": "CRITICAL-THREAT-001",
+  "send_interval_sec": 2,
+  "modules": {
+    "event_log": true,
+    "file_integrity": true,
+    "network_monitor": true
+  },
+  "thresholds": {
+    "failed_login": 5,
+    "suspicious_ports": 20
+  },
+  "socket": { "host": "127.0.0.1", "port": 8765 },
+  "queue_db": "agent_queue.db",
+  "watch_dirs": ["C:\\Windows\\System32\\config", "C:\\Program Files"]
+}
